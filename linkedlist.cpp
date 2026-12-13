@@ -32,6 +32,7 @@ public:
             head = newnode;
         }
     }
+    
     void push_back(int val) {
         node* newnode = new node(val);
         //node newnode(val); //static
